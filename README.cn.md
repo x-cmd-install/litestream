@@ -38,22 +38,22 @@ x install litestream
 
 ## 流行度
 
-- **Star**: 14,728 · **Fork**: 468 · **开放 issue**: 694 · **贡献者**: 65
+- **Star**: 14,734 · **Fork**: 468 · **开放 issue**: 695 · **贡献者**: 65
 
 ## 累计统计
 
-- **发布数**: 44 · **已合并 PR**: 659 · **开放 PR**: 40 · **已关闭 issue**: 634 · **开放 issue**: 60 · **提交数**: 810
+- **发布数**: 44 · **已合并 PR**: 659 · **开放 PR**: 40 · **已关闭 issue**: 636 · **开放 issue**: 59 · **提交数**: 810
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 23 | 7 | 12 | 8 | 37 |
-| last60d | 2026-09-30 | 1 | 62 | 16 | 25 | 13 | 84 |
-| 90d | 2026-08-31 | 2 | 76 | 19 | 34 | 29 | 95 |
-| last180d | 2026-06-02 | 7 | 147 | 33 | 110 | 50 | 153 |
-| 360d | 2025-12-04 | 18 | 356 | 40 | 260 | 60 | 346 |
-| last720d | 2024-12-09 | 22 | 465 | 40 | 360 | 60 | 469 |
+| 30d | 2026-10-31 | 1 | 22 | 7 | 12 | 8 | 37 |
+| last60d | 2026-10-01 | 1 | 62 | 16 | 24 | 14 | 84 |
+| 90d | 2026-09-01 | 1 | 76 | 19 | 34 | 30 | 95 |
+| last180d | 2026-06-03 | 7 | 147 | 33 | 112 | 49 | 153 |
+| 360d | 2025-12-05 | 18 | 356 | 40 | 262 | 59 | 346 |
+| last720d | 2024-12-10 | 22 | 465 | 40 | 362 | 59 | 469 |
 
 ## Release 资产
 
@@ -93,6 +93,14 @@ x install litestream
 | [litestream-vfs-v0.5.18-linux-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.18/litestream-vfs-v0.5.18-linux-arm64.tar.gz) | 29.5 MiB | `native/linux/arm64` |
 | [litestream-vfs-v0.5.18-linux-arm64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.18/litestream-vfs-v0.5.18-linux-arm64.tar.gz.sha256) | 108 B | `native/linux/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/litestream) 上共有 **14** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.5.18` | ✅ latest |
+
 ## 改进这些数据
 
 litestream 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `litestream` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -102,4 +110,4 @@ litestream 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:39:01Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:59:43Z._

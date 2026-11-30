@@ -38,22 +38,22 @@ Total: **79,694** lines of code across **199** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 14,728 · **Forks**: 468 · **Open issues**: 694 · **Contributors**: 65
+- **Stars**: 14,734 · **Forks**: 468 · **Open issues**: 695 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 659 · **Open PRs**: 40 · **Closed issues**: 634 · **Open issues**: 60 · **Commits**: 810
+- **Releases**: 44 · **Merged PRs**: 659 · **Open PRs**: 40 · **Closed issues**: 636 · **Open issues**: 59 · **Commits**: 810
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 23 | 7 | 12 | 8 | 37 |
-| last60d | 2026-09-30 | 1 | 62 | 16 | 25 | 13 | 84 |
-| 90d | 2026-08-31 | 2 | 76 | 19 | 34 | 29 | 95 |
-| last180d | 2026-06-02 | 7 | 147 | 33 | 110 | 50 | 153 |
-| 360d | 2025-12-04 | 18 | 356 | 40 | 260 | 60 | 346 |
-| last720d | 2024-12-09 | 22 | 465 | 40 | 360 | 60 | 469 |
+| 30d | 2026-10-31 | 1 | 22 | 7 | 12 | 8 | 37 |
+| last60d | 2026-10-01 | 1 | 62 | 16 | 24 | 14 | 84 |
+| 90d | 2026-09-01 | 1 | 76 | 19 | 34 | 30 | 95 |
+| last180d | 2026-06-03 | 7 | 147 | 33 | 112 | 49 | 153 |
+| 360d | 2025-12-05 | 18 | 356 | 40 | 262 | 59 | 346 |
+| last720d | 2024-12-10 | 22 | 465 | 40 | 362 | 59 | 469 |
 
 ## Release assets
 
@@ -93,6 +93,14 @@ Total: **79,694** lines of code across **199** files in the top 5 languages.
 | [litestream-vfs-v0.5.18-linux-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.18/litestream-vfs-v0.5.18-linux-arm64.tar.gz) | 29.5 MiB | `native/linux/arm64` |
 | [litestream-vfs-v0.5.18-linux-arm64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.18/litestream-vfs-v0.5.18-linux-arm64.tar.gz.sha256) | 108 B | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/litestream). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.5.18` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for litestream lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `litestream` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +110,4 @@ Install metadata for litestream lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:39:00Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:59:41Z._
