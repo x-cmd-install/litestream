@@ -14,15 +14,25 @@ x install litestream
 
 ## 代码洞察
 
-合计: **79,694** 行代码（覆盖前 5 种语言、共 **199** 个文件）。
+合计: **81,121** 行代码（覆盖前 5 种语言、共 **201** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 71,461 | 5,708 | 11,490 | 160 |
+| Go | 72,888 | 5,736 | 11,596 | 162 |
 | Sh | 4,109 | 374 | 843 | 24 |
 | CHeader | 2,465 | 11,720 | 366 | 3 |
 | Json | 960 | 0 | 2 | 7 |
 | Python | 183 | 2 | 30 | 5 |
+
+## OpenSSF Scorecard 评分
+
+总评分: **5.6 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (4/10) — Found 12/30 approved changesets -- score normalized to 4
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -33,27 +43,27 @@ x install litestream
 ## 发布
 
 - **最新版本**: `v0.5.18` (2026-11-03)
-- **最近提交**: 2026-11-28
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 33 个
 
 ## 流行度
 
-- **Star**: 14,734 · **Fork**: 468 · **开放 issue**: 695 · **贡献者**: 65
+- **Star**: 14,749 · **Fork**: 469 · **开放 issue**: 697 · **贡献者**: 65
 
 ## 累计统计
 
-- **发布数**: 44 · **已合并 PR**: 659 · **开放 PR**: 40 · **已关闭 issue**: 636 · **开放 issue**: 59 · **提交数**: 810
+- **发布数**: 44 · **已合并 PR**: 662 · **开放 PR**: 38 · **已关闭 issue**: 639 · **开放 issue**: 58 · **提交数**: 813
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 22 | 7 | 12 | 8 | 37 |
-| last60d | 2026-10-01 | 1 | 62 | 16 | 24 | 14 | 84 |
-| 90d | 2026-09-01 | 1 | 76 | 19 | 34 | 30 | 95 |
-| last180d | 2026-06-03 | 7 | 147 | 33 | 112 | 49 | 153 |
-| 360d | 2025-12-05 | 18 | 356 | 40 | 262 | 59 | 346 |
-| last720d | 2024-12-10 | 22 | 465 | 40 | 362 | 59 | 469 |
+| 30d | 2026-11-01 | 1 | 24 | 5 | 14 | 7 | 40 |
+| last60d | 2026-10-02 | 1 | 62 | 14 | 26 | 12 | 87 |
+| 90d | 2026-09-02 | 1 | 78 | 17 | 37 | 29 | 98 |
+| last180d | 2026-06-04 | 7 | 150 | 31 | 115 | 48 | 156 |
+| 360d | 2025-12-06 | 18 | 358 | 38 | 264 | 58 | 349 |
+| last720d | 2024-12-11 | 22 | 468 | 38 | 365 | 58 | 471 |
 
 ## Release 资产
 
@@ -93,14 +103,6 @@ x install litestream
 | [litestream-vfs-v0.5.18-linux-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.18/litestream-vfs-v0.5.18-linux-arm64.tar.gz) | 29.5 MiB | `native/linux/arm64` |
 | [litestream-vfs-v0.5.18-linux-arm64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.18/litestream-vfs-v0.5.18-linux-arm64.tar.gz.sha256) | 108 B | `native/linux/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/litestream) 上共有 **14** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `0.5.18` | ✅ latest |
-
 ## 改进这些数据
 
 litestream 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `litestream` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -110,4 +112,4 @@ litestream 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:59:43Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:15:46Z._
