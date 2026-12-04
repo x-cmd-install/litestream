@@ -14,11 +14,11 @@ x install litestream
 
 ## Code insight
 
-Total: **81,193** lines of code across **201** files in the top 5 languages.
+Total: **82,417** lines of code across **205** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 72,960 | 5,739 | 11,606 | 162 |
+| Go | 74,184 | 5,824 | 11,718 | 166 |
 | Sh | 4,109 | 374 | 843 | 24 |
 | CHeader | 2,465 | 11,720 | 366 | 3 |
 | Json | 960 | 0 | 2 | 7 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.19` (2026-12-02)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 33
 
 ## Popularity
 
-- **Stars**: 14,762 · **Forks**: 470 · **Open issues**: 699 · **Contributors**: 66
+- **Stars**: 14,777 · **Forks**: 469 · **Open issues**: 700 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 663 · **Open PRs**: 41 · **Closed issues**: 640 · **Open issues**: 59 · **Commits**: 814
+- **Releases**: 45 · **Merged PRs**: 668 · **Open PRs**: 37 · **Closed issues**: 643 · **Open issues**: 57 · **Commits**: 819
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 25 | 7 | 15 | 8 | 41 |
-| last60d | 2026-10-03 | 2 | 63 | 17 | 27 | 13 | 88 |
-| 90d | 2026-09-03 | 2 | 75 | 20 | 36 | 29 | 99 |
-| last180d | 2026-06-05 | 8 | 151 | 34 | 116 | 49 | 157 |
-| 360d | 2025-12-07 | 19 | 359 | 41 | 263 | 59 | 350 |
-| last720d | 2024-12-12 | 23 | 469 | 41 | 366 | 59 | 472 |
+| 30d | 2026-11-04 | 1 | 29 | 4 | 17 | 7 | 46 |
+| last60d | 2026-10-05 | 2 | 67 | 13 | 29 | 12 | 93 |
+| 90d | 2026-09-05 | 2 | 79 | 16 | 37 | 24 | 104 |
+| last180d | 2026-06-07 | 8 | 155 | 31 | 118 | 48 | 162 |
+| 360d | 2025-12-09 | 18 | 359 | 37 | 265 | 57 | 355 |
+| last720d | 2024-12-14 | 23 | 474 | 37 | 368 | 57 | 477 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for litestream lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:56:03Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:11:03Z._
