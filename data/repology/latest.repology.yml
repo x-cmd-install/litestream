@@ -2,27 +2,39 @@
   srcname: litestream
   binname: litestream
   visiblename: litestream
-  version: 0.5.18
-  origversion: 0.5.18-1
+  version: 0.5.19
+  origversion: 0.5.19-1
   status: newest
   summary: Streaming S3 replication for SQLite.
   maintainers:
     - wansing@aur
   licenses:
     - Apache
+- repo: aur
+  srcname: litestream-bin
+  binname: litestream-bin
+  visiblename: litestream-bin
+  version: 0.5.19
+  origversion: 0.5.19-1
+  status: newest
+  summary: Streaming replication for SQLite
+  maintainers:
+    - tee@aur
+  licenses:
+    - Apache-2.0
 - repo: chocolatey
   binname: litestream
   visiblename: Litestream
   version: 0.5.18
   origversion: null
-  status: newest
+  status: outdated
   summary: Streaming replication for SQLite
 - repo: freebsd
   srcname: databases/litestream
   binname: litestream
   visiblename: databases/litestream
-  version: 0.5.18
-  origversion: 0.5.18_1
+  version: 0.5.19
+  origversion: null
   status: newest
   summary: Streaming replication for SQLite
   maintainers:
@@ -74,7 +86,7 @@
   visiblename: litestream
   version: 0.5.18
   origversion: null
-  status: newest
+  status: outdated
   summary: Streaming replication for SQLite
   maintainers:
     - herbygillot@github
@@ -93,10 +105,22 @@
     - yuuki@protonmail.com
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: litestream
   visiblename: litestream
   version: 0.5.18
+  origversion: null
+  status: outdated
+  summary: Streaming replication for SQLite
+  maintainers:
+    - yuuki@protonmail.com
+    - konrad.malik@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: litestream
+  visiblename: litestream
+  version: 0.5.19
   origversion: null
   status: newest
   summary: Streaming replication for SQLite
@@ -105,6 +129,30 @@
     - konrad.malik@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: litestream
+  visiblename: litestream
+  version: 0.3.13
+  origversion: null
+  status: outdated
+  summary: Streaming replication for SQLite
+  maintainers:
+    - yuuki@protonmail.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: litestream
+  visiblename: litestream
+  version: 0.3.13
+  origversion: null
+  status: outdated
+  summary: Streaming replication for SQLite
+  maintainers:
+    - yuuki@protonmail.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: nix_stable_25_05
   srcname: litestream
   visiblename: litestream
@@ -137,30 +185,6 @@
   status: outdated
   maintainers:
     - alecbcs@spack
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: litestream
-  visiblename: litestream
-  version: 0.3.13
-  origversion: null
-  status: outdated
-  summary: Streaming replication for SQLite
-  maintainers:
-    - yuuki@protonmail.com
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: litestream
-  visiblename: litestream
-  version: 0.3.13
-  origversion: null
-  status: outdated
-  summary: Streaming replication for SQLite
-  maintainers:
-    - yuuki@protonmail.com
   licenses:
     - Apache-2.0
   vulnerable: true
