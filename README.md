@@ -14,11 +14,11 @@ x install litestream
 
 ## Code insight
 
-Total: **82,854** lines of code across **205** files in the top 5 languages.
+Total: **85,283** lines of code across **209** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 74,621 | 5,823 | 11,742 | 166 |
+| Go | 77,050 | 5,878 | 11,996 | 170 |
 | Sh | 4,109 | 374 | 843 | 24 |
 | CHeader | 2,465 | 11,720 | 366 | 3 |
 | Json | 960 | 0 | 2 | 7 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.19` (2026-12-02)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 - **Assets in release**: 33
 
 ## Popularity
 
-- **Stars**: 14,813 · **Forks**: 470 · **Open issues**: 701 · **Contributors**: 67
+- **Stars**: 14,856 · **Forks**: 469 · **Open issues**: 702 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 669 · **Open PRs**: 38 · **Closed issues**: 644 · **Open issues**: 57 · **Commits**: 820
+- **Releases**: 45 · **Merged PRs**: 674 · **Open PRs**: 33 · **Closed issues**: 649 · **Open issues**: 53 · **Commits**: 825
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 28 | 6 | 18 | 7 | 0 |
-| last60d | 2026-10-07 | 2 | 65 | 14 | 28 | 12 | 0 |
-| 90d | 2026-09-07 | 2 | 80 | 17 | 38 | 24 | 0 |
-| last180d | 2026-06-09 | 7 | 154 | 32 | 117 | 47 | 0 |
-| 360d | 2025-12-11 | 18 | 355 | 38 | 265 | 57 | 0 |
-| last720d | 2024-12-16 | 23 | 475 | 38 | 369 | 57 | 478 |
+| 30d | 2026-11-08 | 1 | 31 | 4 | 19 | 6 | 36 |
+| last60d | 2026-10-09 | 2 | 64 | 9 | 29 | 11 | 86 |
+| 90d | 2026-09-09 | 2 | 83 | 14 | 40 | 23 | 103 |
+| last180d | 2026-06-11 | 7 | 157 | 27 | 121 | 44 | 165 |
+| 360d | 2025-12-13 | 17 | 359 | 33 | 266 | 53 | 347 |
+| last720d | 2024-12-18 | 23 | 480 | 33 | 374 | 53 | 483 |
 
 ## Release assets
 
@@ -103,6 +103,14 @@ Lowest-scoring checks:
 | [litestream-vfs-v0.5.19-linux-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.19/litestream-vfs-v0.5.19-linux-arm64.tar.gz) | 29.6 MiB | `native/linux/arm64` |
 | [litestream-vfs-v0.5.19-linux-arm64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.19/litestream-vfs-v0.5.19-linux-arm64.tar.gz.sha256) | 108 B | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/litestream). **4** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.5.19` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for litestream lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `litestream` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -112,4 +120,4 @@ Install metadata for litestream lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:35:26Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:20:01Z._
