@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2536,
       "digest": "sha256:477f3c5c8242becce2b9899d901da196aaf8a38442b75e162ae401bdd84d494a",
-      "download_count": 111,
+      "download_count": 370,
       "created_at": "2026-12-08T20:14:28Z",
       "updated_at": "2026-12-08T20:14:28Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 16941161,
       "digest": "sha256:9427b9027d4e6bd144685d94e739445f5899000e333dc3c894c9f30edf0d16ce",
-      "download_count": 84,
+      "download_count": 225,
       "created_at": "2026-12-08T20:14:17Z",
       "updated_at": "2026-12-08T20:14:19Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-darwin-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 18165899,
       "digest": "sha256:6c52979a1eed0c3273f6ebecb1a61a69c4d5d334b2ad17f750e5b00d1f927b9c",
-      "download_count": 5,
+      "download_count": 11,
       "created_at": "2026-12-08T20:14:17Z",
       "updated_at": "2026-12-08T20:14:19Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-darwin-x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 16037882,
       "digest": "sha256:95bc5b0701c9cd34a8fe65adb6366443e75f05853a00455b2514b0a95f359de8",
-      "download_count": 8,
+      "download_count": 18,
       "created_at": "2026-12-08T20:14:23Z",
       "updated_at": "2026-12-08T20:14:24Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-arm64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 16039536,
       "digest": "sha256:3d6161620c67fbaa040e17a3cc829216199ecb6b0e0773d77ea93b0c75230328",
-      "download_count": 18,
+      "download_count": 126,
       "created_at": "2026-12-08T20:14:20Z",
       "updated_at": "2026-12-08T20:14:56Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-arm64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 16465756,
       "digest": "sha256:86cc51942e9d90dc21868207072b545da9e190bb14cff70ea77171dcd146f53e",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-08T20:14:19Z",
       "updated_at": "2026-12-08T20:14:21Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-armv7.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 17665842,
       "digest": "sha256:4dddb8aac23bffde79f3190e800c1a216822a263fd0c712df24cc5ca40c46547",
-      "download_count": 33,
+      "download_count": 104,
       "created_at": "2026-12-08T20:14:24Z",
       "updated_at": "2026-12-08T20:14:25Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-x86_64.deb"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 18205180,
       "digest": "sha256:c24a7dc96c08efdab52ace4a8fe5650074bf82a86ddbbbfcf727d4b071c41ccd",
-      "download_count": 11,
+      "download_count": 16,
       "created_at": "2026-12-08T20:14:25Z",
       "updated_at": "2026-12-08T20:14:26Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-x86_64.rpm"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 17670285,
       "digest": "sha256:4e1688865b0b3e064de9ca3c6b4145389c4835b05c416e584f034b9c3bf424f6",
-      "download_count": 538,
+      "download_count": 1188,
       "created_at": "2026-12-08T20:14:20Z",
       "updated_at": "2026-12-08T20:14:21Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-x86_64.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 186834,
       "digest": "sha256:7a550c5e7477ba1c2a1a42adeda14a6ddc22b23c10906c9ed7d28cb399453647",
-      "download_count": 12,
+      "download_count": 15,
       "created_at": "2026-12-08T20:14:28Z",
       "updated_at": "2026-12-08T20:14:28Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-x86_64.tar.gz.sbom.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 16154107,
       "digest": "sha256:2548320b6ac0ae62fe323fbac4860cca0ce130a2185071cd89b3c093bf7e1144",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-08T20:14:17Z",
       "updated_at": "2026-12-08T20:14:19Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-windows-arm64.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 18119490,
       "digest": "sha256:c35e8d67d93fa8498939ee403197fdcff1f2fb39f7144f43108f69b16bacc541",
-      "download_count": 23,
+      "download_count": 56,
       "created_at": "2026-12-08T20:14:17Z",
       "updated_at": "2026-12-08T20:14:19Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-windows-x86_64.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:342bbd36cc9310f28c83e165bb0b3fc8c923bbb750873f1584e096c292d158bf",
-      "download_count": 35,
+      "download_count": 104,
       "created_at": "2026-12-08T20:18:14Z",
       "updated_at": "2026-12-08T20:18:15Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-darwin-amd64.tar.gz.sha256"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 18539761,
       "digest": "sha256:59c2f618c276b94d2cac4a792dddd54ae595861dabbd174a0659df201e7fbcfd",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-08T20:17:09Z",
       "updated_at": "2026-12-08T20:17:10Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-darwin-arm64.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 33980833,
       "digest": "sha256:2f1a9531fd52eb9442dd1b5fe05ee1bc78a710d9ea680d9c5199d1fe2d8f712a",
-      "download_count": 4,
+      "download_count": 10,
       "created_at": "2026-12-08T20:17:24Z",
       "updated_at": "2026-12-08T20:17:25Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-linux-amd64.tar.gz"
@@ -1230,8 +1230,8 @@
   "body": "## Platform Support\n\n⚠️ **Windows Notice**: Windows binaries are provided for convenience but Windows is NOT an officially supported platform. Use at your own risk. Community contributions for Windows improvements are welcome.\n\n✅ **Supported Platforms**: Linux (amd64, arm64, armv6, armv7), macOS (amd64, arm64)\n\n## Installation\n\n### Homebrew (macOS and Linux)\n```bash\nbrew tap benbjohnson/litestream\nbrew install litestream\n```\n\n### Debian/Ubuntu\nDownload the `.deb` file for your architecture and install:\n```bash\nsudo dpkg -i litestream-*.deb\n```\n\n### RPM-based systems\nDownload the `.rpm` file for your architecture and install:\n```bash\nsudo rpm -i litestream-*.rpm\n```\n\n### Binary installation\nDownload the appropriate archive for your platform, extract, and move to your PATH.\n\n## VFS Extension (Experimental)\n\nSQLite loadable extensions for read-only access to Litestream replicas are available for supported platforms:\n\n| Platform | File |\n|----------|------|\n| Linux x86_64 | `litestream-vfs-v0.5.20-linux-amd64.tar.gz` |\n| Linux ARM64 | `litestream-vfs-v0.5.20-linux-arm64.tar.gz` |\n| macOS Intel | `litestream-vfs-v0.5.20-darwin-amd64.tar.gz` |\n| macOS Apple Silicon | `litestream-vfs-v0.5.20-darwin-arm64.tar.gz` |\n\nInstall via package managers:\n```bash\npip install litestream-vfs    # Python\nnpm install litestream-vfs    # Node.js\ngem install litestream-vfs    # Ruby\n```\n\n## Changelog\n* 4c42955af9a0082e6f46fabdb4d7a2344ef34d60 feat(s3lease): add standalone S3 lease runner (#1317)\n* 27b5e33da716b717dee5700c4497747fa8c5a68c fix(compaction): compact up to a TXID gap above L0 (#1673)\n* f0d0c5de5cb274932a64e719302478e2710988ba fix(config): support the ${VAR:-default} form when expanding env vars (#1683)\n* db5db084379056200a71588173ebfe58517e66a4 fix(db): preserve WAL reset continuity across checkpoints and restarts (#1616)\n* 1c9ccedc0b9711db548d14852c3b46f73ce26fec fix(file): accept drive-letter file URLs on Windows (#1672)\n* 5703860d1625dee57f35303acb06af181385312b fix(follow): guard stale WAL and scope LTX spools (#1675)\n* 79664ff2bb7c6d95a101ebc4ce1368c8fa24a248 fix(gs): use JSON object reads for GCS client Init (#1680)\n* 9cc007a8913d09c15be3c0886e7d17a838dc5d28 fix(replica): restart compaction after snapshots (#1558)\n* 0f67d7ce9b87203851ea169f186b904dfec0d3f8 fix(replica): self-heal L0 TXID gaps so compaction can proceed (#1155)\n* 1da5cb222d3366f9c89063541171189aeeb8fd5d fix(replica): upload only missing L0 gap files (#1462)\n* e96f44bb00a6dd25a9f2505c35bc2ac7fea4e3a3 fix(replicate): fail at startup when a database path is a directory (#1669)\n* a5f73535644913eef881658ad0b271fbe4b809f9 fix(restore): stop follow mode stalling behind long-lived readers (#1628)\n* 043a31004190d565b90e28a3062a33b9e0376ffa fix(retention): bound idle L0 polling (#1577)\n* c128ddaa445bfe863b2729ae1974fdbf6c4227d6 fix: address lint audit bugs, tagged test builds, and Go 1.26 idioms (#1687)\n* 5c25a82d5f1cb2b40836a3c830863e60febcbc62 perf(s3,replica): use S3 StartAfter for LTXFiles seek and deduplicate cold-start L1 listing (#1679)\n* b79a2e695ff913e2b2170f659f2f6d962a52fbc5 refactor: apply go fix modernizations across codebase (#1677)\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/benbjohnson/litestream/releases/474271130/reactions",
-    "total_count": 2,
-    "+1": 0,
+    "total_count": 3,
+    "+1": 1,
     "-1": 0,
     "laugh": 0,
     "hooray": 2,
