@@ -14,11 +14,11 @@ x install litestream
 
 ## Code insight
 
-Total: **100,782** lines of code across **227** files in the top 5 languages.
+Total: **107,227** lines of code across **240** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 92,549 | 6,467 | 13,548 | 188 |
+| Go | 98,994 | 6,606 | 14,123 | 201 |
 | Sh | 4,109 | 374 | 843 | 24 |
 | CHeader | 2,465 | 11,720 | 366 | 3 |
 | Json | 960 | 0 | 2 | 7 |
@@ -42,66 +42,66 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.5.20` (2026-12-08)
+- **Latest**: `v0.5.21` (2026-12-15)
 - **Last commit**: 2026-12-14
 - **Assets in release**: 33
 
 ## Popularity
 
-- **Stars**: 14,886 · **Forks**: 473 · **Open issues**: 707 · **Contributors**: 74
+- **Stars**: 14,809 · **Forks**: 473 · **Open issues**: 713 · **Contributors**: 76
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 698 · **Open PRs**: 15 · **Closed issues**: 663 · **Open issues**: 44 · **Commits**: 848
+- **Releases**: 47 · **Merged PRs**: 706 · **Open PRs**: 14 · **Closed issues**: 669 · **Open issues**: 44 · **Commits**: 856
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 39 | 8 | 20 | 5 | 54 |
-| last60d | 2026-10-15 | 3 | 70 | 10 | 34 | 9 | 98 |
-| 90d | 2026-09-15 | 3 | 97 | 11 | 46 | 15 | 125 |
-| last180d | 2026-06-17 | 8 | 176 | 13 | 130 | 36 | 188 |
-| 360d | 2025-12-19 | 16 | 366 | 15 | 271 | 44 | 364 |
-| last720d | 2024-12-24 | 24 | 504 | 15 | 388 | 44 | 506 |
+| 30d | 2026-11-15 | 3 | 47 | 8 | 24 | 5 | 62 |
+| last60d | 2026-10-16 | 4 | 78 | 10 | 40 | 9 | 106 |
+| 90d | 2026-09-16 | 4 | 105 | 11 | 52 | 15 | 133 |
+| last180d | 2026-06-18 | 9 | 181 | 13 | 136 | 36 | 196 |
+| 360d | 2025-12-20 | 17 | 370 | 14 | 276 | 44 | 372 |
+| last720d | 2024-12-25 | 25 | 512 | 14 | 394 | 44 | 514 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/checksums.txt) | 2.5 KiB | `other` |
-| [litestream-0.5.20-darwin-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-darwin-arm64.tar.gz) | 16.2 MiB | `native/darwin/arm64` |
-| [litestream-0.5.20-darwin-arm64.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-darwin-arm64.tar.gz.sbom.json) | 184.1 KiB | `native/darwin/arm64` |
-| [litestream-0.5.20-darwin-x86_64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-darwin-x86_64.tar.gz) | 17.3 MiB | `native/darwin/x64` |
-| [litestream-0.5.20-darwin-x86_64.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-darwin-x86_64.tar.gz.sbom.json) | 184.2 KiB | `native/darwin/x64` |
-| [litestream-0.5.20-linux-arm64.deb](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-arm64.deb) | 15.3 MiB | `native/linux/arm64` |
-| [litestream-0.5.20-linux-arm64.rpm](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-arm64.rpm) | 15.7 MiB | `native/linux/arm64` |
-| [litestream-0.5.20-linux-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-arm64.tar.gz) | 15.3 MiB | `native/linux/arm64` |
-| [litestream-0.5.20-linux-arm64.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-arm64.tar.gz.sbom.json) | 182.3 KiB | `native/linux/arm64` |
-| [litestream-0.5.20-linux-armv6.deb](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-armv6.deb) | 15.7 MiB | `native/linux/arm` |
-| [litestream-0.5.20-linux-armv6.rpm](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-armv6.rpm) | 16.1 MiB | `native/linux/arm` |
-| [litestream-0.5.20-linux-armv6.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-armv6.tar.gz) | 15.7 MiB | `native/linux/arm` |
-| [litestream-0.5.20-linux-armv6.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-armv6.tar.gz.sbom.json) | 182.3 KiB | `native/linux/arm` |
-| [litestream-0.5.20-linux-armv7.deb](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-armv7.deb) | 15.7 MiB | `native/linux/arm` |
-| [litestream-0.5.20-linux-armv7.rpm](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-armv7.rpm) | 16.1 MiB | `native/linux/arm` |
-| [litestream-0.5.20-linux-armv7.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-armv7.tar.gz) | 15.7 MiB | `native/linux/arm` |
-| [litestream-0.5.20-linux-armv7.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-armv7.tar.gz.sbom.json) | 182.3 KiB | `native/linux/arm` |
-| [litestream-0.5.20-linux-x86_64.deb](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-x86_64.deb) | 16.8 MiB | `native/linux/x64` |
-| [litestream-0.5.20-linux-x86_64.rpm](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-x86_64.rpm) | 17.4 MiB | `native/linux/x64` |
-| [litestream-0.5.20-linux-x86_64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-x86_64.tar.gz) | 16.9 MiB | `native/linux/x64` |
-| [litestream-0.5.20-linux-x86_64.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-linux-x86_64.tar.gz.sbom.json) | 182.5 KiB | `native/linux/x64` |
-| [litestream-0.5.20-windows-arm64.zip](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-windows-arm64.zip) | 15.4 MiB | `native/win/arm64` |
-| [litestream-0.5.20-windows-arm64.zip.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-windows-arm64.zip.sbom.json) | 183.8 KiB | `native/win/arm64` |
-| [litestream-0.5.20-windows-x86_64.zip](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-windows-x86_64.zip) | 17.3 MiB | `native/win/x64` |
-| [litestream-0.5.20-windows-x86_64.zip.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-0.5.20-windows-x86_64.zip.sbom.json) | 183.9 KiB | `native/win/x64` |
-| [litestream-vfs-v0.5.20-darwin-amd64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-darwin-amd64.tar.gz) | 19.0 MiB | `native/darwin/x64` |
-| [litestream-vfs-v0.5.20-darwin-amd64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-darwin-amd64.tar.gz.sha256) | 109 B | `native/darwin/x64` |
-| [litestream-vfs-v0.5.20-darwin-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-darwin-arm64.tar.gz) | 17.7 MiB | `native/darwin/arm64` |
-| [litestream-vfs-v0.5.20-darwin-arm64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-darwin-arm64.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
-| [litestream-vfs-v0.5.20-linux-amd64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-linux-amd64.tar.gz) | 32.4 MiB | `native/linux/x64` |
-| [litestream-vfs-v0.5.20-linux-amd64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-linux-amd64.tar.gz.sha256) | 108 B | `native/linux/x64` |
-| [litestream-vfs-v0.5.20-linux-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-linux-arm64.tar.gz) | 29.7 MiB | `native/linux/arm64` |
-| [litestream-vfs-v0.5.20-linux-arm64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.20/litestream-vfs-v0.5.20-linux-arm64.tar.gz.sha256) | 108 B | `native/linux/arm64` |
+| [checksums.txt](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/checksums.txt) | 2.5 KiB | `other` |
+| [litestream-0.5.21-darwin-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-darwin-arm64.tar.gz) | 16.9 MiB | `native/darwin/arm64` |
+| [litestream-0.5.21-darwin-arm64.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-darwin-arm64.tar.gz.sbom.json) | 188.7 KiB | `native/darwin/arm64` |
+| [litestream-0.5.21-darwin-x86_64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-darwin-x86_64.tar.gz) | 18.1 MiB | `native/darwin/x64` |
+| [litestream-0.5.21-darwin-x86_64.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-darwin-x86_64.tar.gz.sbom.json) | 188.8 KiB | `native/darwin/x64` |
+| [litestream-0.5.21-linux-arm64.deb](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-arm64.deb) | 16.0 MiB | `native/linux/arm64` |
+| [litestream-0.5.21-linux-arm64.rpm](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-arm64.rpm) | 16.4 MiB | `native/linux/arm64` |
+| [litestream-0.5.21-linux-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-arm64.tar.gz) | 16.0 MiB | `native/linux/arm64` |
+| [litestream-0.5.21-linux-arm64.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-arm64.tar.gz.sbom.json) | 187.0 KiB | `native/linux/arm64` |
+| [litestream-0.5.21-linux-armv6.deb](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-armv6.deb) | 16.4 MiB | `native/linux/arm` |
+| [litestream-0.5.21-linux-armv6.rpm](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-armv6.rpm) | 16.9 MiB | `native/linux/arm` |
+| [litestream-0.5.21-linux-armv6.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-armv6.tar.gz) | 16.4 MiB | `native/linux/arm` |
+| [litestream-0.5.21-linux-armv6.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-armv6.tar.gz.sbom.json) | 187.0 KiB | `native/linux/arm` |
+| [litestream-0.5.21-linux-armv7.deb](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-armv7.deb) | 16.4 MiB | `native/linux/arm` |
+| [litestream-0.5.21-linux-armv7.rpm](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-armv7.rpm) | 16.9 MiB | `native/linux/arm` |
+| [litestream-0.5.21-linux-armv7.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-armv7.tar.gz) | 16.4 MiB | `native/linux/arm` |
+| [litestream-0.5.21-linux-armv7.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-armv7.tar.gz.sbom.json) | 187.0 KiB | `native/linux/arm` |
+| [litestream-0.5.21-linux-x86_64.deb](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-x86_64.deb) | 17.6 MiB | `native/linux/x64` |
+| [litestream-0.5.21-linux-x86_64.rpm](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-x86_64.rpm) | 18.1 MiB | `native/linux/x64` |
+| [litestream-0.5.21-linux-x86_64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-x86_64.tar.gz) | 17.6 MiB | `native/linux/x64` |
+| [litestream-0.5.21-linux-x86_64.tar.gz.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-linux-x86_64.tar.gz.sbom.json) | 187.1 KiB | `native/linux/x64` |
+| [litestream-0.5.21-windows-arm64.zip](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-windows-arm64.zip) | 16.1 MiB | `native/win/arm64` |
+| [litestream-0.5.21-windows-arm64.zip.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-windows-arm64.zip.sbom.json) | 188.5 KiB | `native/win/arm64` |
+| [litestream-0.5.21-windows-x86_64.zip](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-windows-x86_64.zip) | 18.1 MiB | `native/win/x64` |
+| [litestream-0.5.21-windows-x86_64.zip.sbom.json](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-0.5.21-windows-x86_64.zip.sbom.json) | 188.6 KiB | `native/win/x64` |
+| [litestream-vfs-v0.5.21-darwin-amd64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-darwin-amd64.tar.gz) | 19.0 MiB | `native/darwin/x64` |
+| [litestream-vfs-v0.5.21-darwin-amd64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-darwin-amd64.tar.gz.sha256) | 109 B | `native/darwin/x64` |
+| [litestream-vfs-v0.5.21-darwin-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-darwin-arm64.tar.gz) | 17.7 MiB | `native/darwin/arm64` |
+| [litestream-vfs-v0.5.21-darwin-arm64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-darwin-arm64.tar.gz.sha256) | 109 B | `native/darwin/arm64` |
+| [litestream-vfs-v0.5.21-linux-amd64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-linux-amd64.tar.gz) | 32.5 MiB | `native/linux/x64` |
+| [litestream-vfs-v0.5.21-linux-amd64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-linux-amd64.tar.gz.sha256) | 108 B | `native/linux/x64` |
+| [litestream-vfs-v0.5.21-linux-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-linux-arm64.tar.gz) | 29.8 MiB | `native/linux/arm64` |
+| [litestream-vfs-v0.5.21-linux-arm64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-linux-arm64.tar.gz.sha256) | 108 B | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -112,4 +112,4 @@ Install metadata for litestream lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:08:21Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:20:58Z._
