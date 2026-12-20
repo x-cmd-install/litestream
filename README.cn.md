@@ -14,11 +14,11 @@ x install litestream
 
 ## 代码洞察
 
-合计: **110,215** 行代码（覆盖前 5 种语言、共 **244** 个文件）。
+合计: **113,114** 行代码（覆盖前 5 种语言、共 **246** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 101,982 | 6,668 | 14,359 | 205 |
+| Go | 104,881 | 6,763 | 14,511 | 207 |
 | Sh | 4,109 | 374 | 843 | 24 |
 | CHeader | 2,465 | 11,720 | 366 | 3 |
 | Json | 960 | 0 | 2 | 7 |
@@ -43,27 +43,27 @@ x install litestream
 ## 发布
 
 - **最新版本**: `v0.5.21` (2026-12-15)
-- **最近提交**: 2026-12-18
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 33 个
 
 ## 流行度
 
-- **Star**: 14,821 · **Fork**: 476 · **开放 issue**: 714 · **贡献者**: 77
+- **Star**: 14,824 · **Fork**: 477 · **开放 issue**: 715 · **贡献者**: 78
 
 ## 累计统计
 
-- **发布数**: 47 · **已合并 PR**: 711 · **开放 PR**: 13 · **已关闭 issue**: 674 · **开放 issue**: 40 · **提交数**: 861
+- **发布数**: 47 · **已合并 PR**: 714 · **开放 PR**: 23 · **已关闭 issue**: 677 · **开放 issue**: 38 · **提交数**: 864
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 48 | 7 | 24 | 4 | 67 |
-| last60d | 2026-10-20 | 4 | 80 | 9 | 41 | 7 | 111 |
-| 90d | 2026-09-20 | 4 | 108 | 10 | 55 | 12 | 138 |
-| last180d | 2026-06-22 | 9 | 186 | 12 | 140 | 32 | 201 |
-| 360d | 2025-12-24 | 17 | 373 | 13 | 278 | 40 | 377 |
-| last720d | 2024-12-29 | 25 | 517 | 13 | 399 | 40 | 519 |
+| 30d | 2026-11-20 | 3 | 49 | 18 | 24 | 2 | 61 |
+| last60d | 2026-10-21 | 4 | 81 | 20 | 43 | 6 | 103 |
+| 90d | 2026-09-21 | 4 | 109 | 20 | 56 | 9 | 140 |
+| last180d | 2026-06-23 | 9 | 189 | 22 | 142 | 31 | 202 |
+| 360d | 2025-12-25 | 17 | 376 | 23 | 281 | 38 | 371 |
+| last720d | 2024-12-30 | 25 | 520 | 23 | 402 | 38 | 522 |
 
 ## Release 资产
 
@@ -103,14 +103,6 @@ x install litestream
 | [litestream-vfs-v0.5.21-linux-arm64.tar.gz](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-linux-arm64.tar.gz) | 29.8 MiB | `native/linux/arm64` |
 | [litestream-vfs-v0.5.21-linux-arm64.tar.gz.sha256](https://github.com/benbjohnson/litestream/releases/download/v0.5.21/litestream-vfs-v0.5.21-linux-arm64.tar.gz.sha256) | 108 B | `native/linux/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/litestream) 上共有 **16** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `0.5.19` | ⚠️ outdated |
-
 ## 改进这些数据
 
 litestream 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `litestream` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -120,4 +112,4 @@ litestream 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:43:02Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:37:10Z._
