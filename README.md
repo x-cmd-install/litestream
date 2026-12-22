@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,831 · **Forks**: 479 · **Open issues**: 716 · **Contributors**: 78
+- **Stars**: 14,837 · **Forks**: 481 · **Open issues**: 718 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 714 · **Open PRs**: 24 · **Closed issues**: 679 · **Open issues**: 37 · **Commits**: 864
+- **Releases**: 47 · **Merged PRs**: 714 · **Open PRs**: 20 · **Closed issues**: 679 · **Open issues**: 39 · **Commits**: 864
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 49 | 19 | 24 | 3 | 61 |
-| last60d | 2026-10-22 | 4 | 79 | 21 | 42 | 7 | 103 |
-| 90d | 2026-09-22 | 4 | 109 | 21 | 56 | 8 | 140 |
-| last180d | 2026-06-24 | 9 | 186 | 23 | 143 | 31 | 202 |
-| 360d | 2025-12-26 | 17 | 375 | 24 | 283 | 37 | 371 |
-| last720d | 2024-12-31 | 25 | 520 | 24 | 404 | 37 | 522 |
+| 30d | 2026-11-22 | 3 | 49 | 15 | 24 | 5 | 61 |
+| last60d | 2026-10-23 | 4 | 72 | 17 | 42 | 9 | 103 |
+| 90d | 2026-09-23 | 4 | 108 | 17 | 56 | 10 | 140 |
+| last180d | 2026-06-25 | 9 | 185 | 19 | 143 | 33 | 202 |
+| 360d | 2025-12-27 | 17 | 375 | 20 | 283 | 39 | 371 |
+| last720d | 2025-01-01 | 25 | 520 | 20 | 404 | 39 | 522 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for litestream lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:11:21Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:07:38Z._
