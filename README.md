@@ -14,11 +14,11 @@ x install litestream
 
 ## Code insight
 
-Total: **113,685** lines of code across **246** files in the top 5 languages.
+Total: **114,249** lines of code across **246** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 105,452 | 6,792 | 14,569 | 207 |
+| Go | 106,016 | 6,798 | 14,619 | 207 |
 | Sh | 4,109 | 374 | 843 | 24 |
 | CHeader | 2,465 | 11,720 | 366 | 3 |
 | Json | 960 | 0 | 2 | 7 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,866 · **Forks**: 483 · **Open issues**: 724 · **Contributors**: 79
+- **Stars**: 14,876 · **Forks**: 484 · **Open issues**: 727 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 722 · **Open PRs**: 22 · **Closed issues**: 680 · **Open issues**: 44 · **Commits**: 872
+- **Releases**: 47 · **Merged PRs**: 724 · **Open PRs**: 25 · **Closed issues**: 680 · **Open issues**: 47 · **Commits**: 874
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 53 | 17 | 23 | 10 | 69 |
-| last60d | 2026-10-27 | 4 | 78 | 19 | 42 | 14 | 111 |
-| 90d | 2026-09-27 | 4 | 116 | 19 | 55 | 15 | 148 |
-| last180d | 2026-06-29 | 9 | 193 | 21 | 144 | 38 | 210 |
-| 360d | 2025-12-31 | 17 | 381 | 22 | 279 | 44 | 379 |
-| last720d | 2025-01-05 | 25 | 528 | 22 | 405 | 44 | 530 |
+| 30d | 2026-11-27 | 3 | 49 | 20 | 20 | 13 | 55 |
+| last60d | 2026-10-28 | 4 | 79 | 22 | 41 | 17 | 101 |
+| 90d | 2026-09-28 | 4 | 118 | 22 | 54 | 18 | 150 |
+| last180d | 2026-06-30 | 9 | 193 | 24 | 144 | 41 | 206 |
+| 360d | 2026-01-01 | 17 | 383 | 25 | 279 | 47 | 370 |
+| last720d | 2025-01-06 | 25 | 530 | 25 | 405 | 47 | 532 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for litestream lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:32:11Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:24:40Z._
