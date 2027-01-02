@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2536,
       "digest": "sha256:a4e469c57b1ac1a45d7f1c49c9878bd7bb420cf027c68e0cb82a83db33746cb1",
-      "download_count": 70,
+      "download_count": 228,
       "created_at": "2026-12-31T20:51:32Z",
       "updated_at": "2026-12-31T20:51:33Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17750904,
       "digest": "sha256:54ff2e8a06fb9e2e7a0f870025b1aa026c252c4a627b7b8d602afaae3bb26880",
-      "download_count": 53,
+      "download_count": 160,
       "created_at": "2026-12-31T20:51:07Z",
       "updated_at": "2026-12-31T20:51:09Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-darwin-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 193220,
       "digest": "sha256:f76e8d26241a945dbba1c5347943f8807f41ae3949c4cff075d3677d964ba4c5",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-31T20:51:30Z",
       "updated_at": "2026-12-31T20:51:31Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-darwin-arm64.tar.gz.sbom.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 19050984,
       "digest": "sha256:f7f94856ad3fde002d456cc9dad8e4588c5ae68827d2ed24cd020a29f7a9ebca",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-31T20:51:11Z",
       "updated_at": "2026-12-31T20:51:31Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-darwin-x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 16808114,
       "digest": "sha256:60884d3c67a09ae47de456cd3a2bf08f03710fbbf5d4adb3637788f6a2667d39",
-      "download_count": 3,
+      "download_count": 14,
       "created_at": "2026-12-31T20:51:16Z",
       "updated_at": "2026-12-31T20:51:17Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-linux-arm64.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 17281260,
       "digest": "sha256:a3967563a351f50c1015704b4ce376f9e8a649b8c1a409f84937746ddd25e2f0",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T20:51:14Z",
       "updated_at": "2026-12-31T20:51:31Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-linux-arm64.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 16816950,
       "digest": "sha256:de56caec7099680adaf9984104215d2a9e7505f7fe66a2b53b134fdd024c6ac2",
-      "download_count": 22,
+      "download_count": 108,
       "created_at": "2026-12-31T20:51:09Z",
       "updated_at": "2026-12-31T20:51:11Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-linux-arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 191457,
       "digest": "sha256:13fdce0da95a802c54896c57895f7d4fbde28b8d3af09d8418fb64b6d4a6f855",
-      "download_count": 1,
+      "download_count": 12,
       "created_at": "2026-12-31T20:51:31Z",
       "updated_at": "2026-12-31T20:51:31Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-linux-arm64.tar.gz.sbom.json"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 17267330,
       "digest": "sha256:9cf23779dae8b6267fd58a6016c26f8d399a7a32f2e1dd8a60ca2bc1a0a91c92",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-31T20:51:08Z",
       "updated_at": "2026-12-31T20:51:26Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-linux-armv7.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 18539024,
       "digest": "sha256:33e389214aa78270c75661ae508c82b8b558edf179a7ce7c12e28ba555cd1fc6",
-      "download_count": 22,
+      "download_count": 116,
       "created_at": "2026-12-31T20:51:23Z",
       "updated_at": "2026-12-31T20:51:37Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-linux-x86_64.deb"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 19090211,
       "digest": "sha256:50d2563c4fe4791c6b2960338b2b42660e4f496cd47e538bb5a4d3da23730460",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-31T20:51:14Z",
       "updated_at": "2026-12-31T20:51:16Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-linux-x86_64.rpm"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 18543974,
       "digest": "sha256:6e2fc603fd43f5d25ec6a2f713223f49b3538e3993c2846423b72f2791b445a2",
-      "download_count": 90,
+      "download_count": 657,
       "created_at": "2026-12-31T20:51:10Z",
       "updated_at": "2026-12-31T20:51:11Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-linux-x86_64.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 191578,
       "digest": "sha256:9134d5a9aa216aef3bca718f066e89caebd1de1665bb946929f85bc3b3d3b637",
-      "download_count": 9,
+      "download_count": 20,
       "created_at": "2026-12-31T20:51:31Z",
       "updated_at": "2026-12-31T20:51:32Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-linux-x86_64.tar.gz.sbom.json"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 16904647,
       "digest": "sha256:cc373028b3a8159762f444fd2a729a4301d792fd10b07072bd8b800b64600cef",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-12-31T20:51:08Z",
       "updated_at": "2026-12-31T20:51:09Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-windows-arm64.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 18972686,
       "digest": "sha256:ee5628ff131571d79a9c334a8d176ac46853fcdeed4ec65c92c316c725803077",
-      "download_count": 33,
+      "download_count": 69,
       "created_at": "2026-12-31T20:51:10Z",
       "updated_at": "2026-12-31T20:51:11Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-0.5.22-windows-x86_64.zip"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:520d25707432732c94971d547b318b4be6a0abc6b789c0bc0e08e2992defee97",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-31T20:53:51Z",
       "updated_at": "2026-12-31T20:53:51Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-vfs-v0.5.22-darwin-amd64.tar.gz.sha256"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 18609128,
       "digest": "sha256:52513f9855cf0d489e9ce21cf93846d57f86d0d96e5edfd2e12b22e5173dd16b",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-31T20:53:36Z",
       "updated_at": "2026-12-31T20:53:49Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-vfs-v0.5.22-darwin-arm64.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:17b11d56d647651d85db754d5d0b9adbba9733b41d228491714edae52d033d38",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-31T20:53:36Z",
       "updated_at": "2026-12-31T20:53:36Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-vfs-v0.5.22-darwin-arm64.tar.gz.sha256"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 34102541,
       "digest": "sha256:14408b86a6b85555261635404e1ad9fbec2e809b57bd1c0ffa29359cdc627a2a",
-      "download_count": 3,
+      "download_count": 9,
       "created_at": "2026-12-31T20:53:46Z",
       "updated_at": "2026-12-31T20:53:50Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-vfs-v0.5.22-linux-amd64.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:c4e6ecd8914103290fc020789d986200fe01c0b5696e2ceae2899e6e111465ea",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-31T20:53:46Z",
       "updated_at": "2026-12-31T20:53:46Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-vfs-v0.5.22-linux-amd64.tar.gz.sha256"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:dc08dcc8ac2c6b860994e59b9dcd33b5b1223862c779af97d560b00add543e83",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-31T20:53:43Z",
       "updated_at": "2026-12-31T20:53:43Z",
       "browser_download_url": "https://github.com/benbjohnson/litestream/releases/download/v0.5.22/litestream-vfs-v0.5.22-linux-arm64.tar.gz.sha256"
